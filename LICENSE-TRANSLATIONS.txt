@@ -1,0 +1,4 @@
+Source: Polish Wiktionary, contributors; extraction: https://github.com/djstrong/PL-Wiktionary-To-Dictionary
+Source file: dictionaries/english_polish.txt
+License: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+Changes: lowercase keys, deduplication, first three semicolon-separated groups retained, JSON/JavaScript serialization. Adapted dictionary under same license.

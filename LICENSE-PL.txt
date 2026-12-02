@@ -1,0 +1,11 @@
+
+Słownik SJP.PL - wersja: odmiany słów
+
+Słownik udostępniany na licencjach GPL 2, LGPL 2.1,
+Apache 2.0 oraz Creative Commons Attribution 4.0 International
+
+https://sjp.pl
+
+
+Źródło: https://sjp.pl/sl/odmiany/ — wydanie 2026-11-01.
+Zmiany: wyodrębnienie pojedynczych wyrazów 3–22 liter, usunięcie duplikatów, zamiana na wielkie litery. Licencja wybrana: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

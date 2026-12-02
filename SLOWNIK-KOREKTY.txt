@@ -1,0 +1,37 @@
+0.9.2.1 – ręczne korekty redakcyjne (nie pełna weryfikacja słownika).
+Oznaczenia dotyczą konkretnych znaczeń. Pozostałe hasła zachowano bez zmian.
+art: sztuka; kunszt, umiejętność; jesteś (archaiczne: thou art)
+twain: dwa, dwoje (archaiczne, literackie)
+thou: ty (archaiczne)
+thee: ciebie, ci, tobie (archaiczne)
+thy: twój (archaiczne)
+hath: ma (archaiczne: has)
+doth: robi, czyni (archaiczne: does)
+hither: tutaj, w tę stronę (archaiczne, literackie)
+thither: tam, w tamtą stronę (archaiczne, literackie)
+whence: skąd (formalnie, literacko)
+whither: dokąd (archaiczne, literackie)
+methinks: wydaje mi się (archaiczne)
+forsooth: zaiste, doprawdy (archaiczne)
+ere: przed, zanim (archaiczne, literackie)
+nay: nie (archaiczne, literackie); głos przeciw
+ye: wy (archaiczne)
+gonna: zamierzać, mieć coś zrobić (potoczne: going to)
+wanna: chcieć (potoczne: want to); chcieć czegoś (potoczne: want a)
+innit: prawda?, nie? (potoczne, brytyjskie)
+fuck: pierdolić (wulgarne); kurwa! (wulgarne); uprawiać seks (wulgarne)
+shit: gówno (wulgarne); srać (wulgarne); cholera! (wulgarne)
+bloody: krwawy, zakrwawiony; cholerny, przeklęty (potoczne, brytyjskie)
+bairn: dziecko (regionalne: szkockie i północnoangielskie)
+wee: mały, drobny (zwłaszcza szkockie); siusiać (potoczne)
+gob: grudka lepkiej substancji; gęba, morda (potoczne, brytyjskie)
+mate: kolega, kumpel (potoczne); partner; oficer na statku (żeglarskie)
+kid: dziecko (potoczne); koźlę
+guy: facet, gość (potoczne)
+dude: facet, gość (potoczne)
+xebec: szebeka (żeglarskie: dawny typ statku)
+lorry: ciężarówka (brytyjskie)
+colour: kolor (pisownia brytyjska)
+color: kolor (pisownia amerykańska); kolorować
+yonder: tam, tamten (literackie lub regionalne)
+0.9.3: BAR – bar, knajpa, lokal; korekta na podstawie zgłoszenia użytkownika.
